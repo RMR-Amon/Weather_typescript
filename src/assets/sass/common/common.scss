@@ -1,0 +1,41 @@
+@use "./fonts.scss";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "inter";
+}
+
+html {
+    font-size: 62.5%;
+}
+
+.container {
+    max-width: 136.6rem;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+:root.light_theme {
+    --body-bg: #F5F7FB;
+    --element-bg: #FFFFFF;
+    --text-color: #0C0C0C;
+    --card-bg: #E9EEF8;
+    --purple-bg: #742BEC;
+    --black-bg: #FFFFFF;
+    --icon-color: #8A8F98;
+    --active-icon-color: #742BEC;
+}
+
+:root.dark_theme {
+    --body-bg: #060C1A;
+    --element-bg: #0E1421;
+    --text-color: #fff;
+    --card-bg: #14203A;
+    --purple-bg: #742BEC;
+    --black-bg: #0C0C0C;
+    --icon-color: #676B73;
+    --active-icon-color: #742BEC;
+}

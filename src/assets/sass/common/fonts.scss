@@ -1,0 +1,10 @@
+$Inter:("ExtraBold", 800)("Bold", 700)("Medium", 500)("Regular", 400)("Light", 300);
+
+@each $name,
+$weight in $Inter {
+    @font-face {
+        font-family: "Inter";
+        src: url("/src/assets/fonts/Inter_18pt-#{$name}.ttf");
+        font-weight: $weight;
+    }
+}
